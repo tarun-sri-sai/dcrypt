@@ -2,6 +2,10 @@
 
 All notable changes to the `dcrypt` extension will be documented in this file.
 
+## [v4.4.0]
+
+- Add an OIDC-based publish workflow.
+
 ## [v4.2.3]
 
 - Patch vulnerabilities in `brace-expansion`, `cross-spawn`, and `js-yaml` packages.
