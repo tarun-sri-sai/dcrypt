@@ -2,6 +2,10 @@
 
 All notable changes to the `dcrypt` extension will be documented in this file.
 
+## [v4.2.3]
+
+- Patch vulnerabilities in `brace-expansion`, `cross-spawn`, and `js-yaml` packages.
+
 ## [v4.2.2]
 
 - No longer re-encrypts files not modified since last save.
